@@ -1,0 +1,30 @@
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\appsettings.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\ASP.NET 02 Scoped.staticwebassets.runtime.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\ASP.NET 02 Scoped.exe
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\ASP.NET 02 Scoped.deps.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\ASP.NET 02 Scoped.runtimeconfig.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\ASP.NET 02 Scoped.dll
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\bin\Debug\net8.0\ASP.NET 02 Scoped.pdb
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.AssemblyInfoInputs.cache
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.AssemblyInfo.cs
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.csproj.CoreCompileInputs.cache
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.RazorAssemblyInfo.cache
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.RazorAssemblyInfo.cs
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\staticwebassets\msbuild.ASP.NET 02 Scoped.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\staticwebassets\msbuild.build.ASP.NET 02 Scoped.props
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.ASP.NET 02 Scoped.props
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.ASP.NET 02 Scoped.props
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\scopedcss\bundle\ASP.NET 02 Scoped.styles.css
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\scopedcss\projectbundle\ASP.NET 02 Scoped.bundle.scp.css
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.dll
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\refint\ASP.NET 02 Scoped.dll
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.pdb
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ASP.NET 02 Scoped.genruntimeconfig.cache
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 02 Scoped\obj\Debug\net8.0\ref\ASP.NET 02 Scoped.dll
